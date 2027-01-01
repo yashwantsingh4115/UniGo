@@ -91,7 +91,7 @@ const sendWelcomeEmail = async ({ email, fullName, username, busNumber, routeNam
         <tr><td style="background:linear-gradient(135deg,#F57C00 0%,#FF9800 50%,#FFB74D 100%);border-radius:12px 12px 0 0;padding:36px 32px;text-align:center;">
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
             <tr><td align="center">
-              <img src="https://trackmate-lemon.vercel.app/email-logo.png" alt="UniGo" width="56" height="56" style="display:block;margin:0 auto;border-radius:14px;" />
+              <img src="https://app-unigo.vercel.app/email-logo.png" alt="UniGo" width="56" height="56" style="display:block;margin:0 auto;border-radius:14px;" />
             </td></tr>
             <tr><td align="center" style="padding-top:14px;">
               <h1 style="margin:0;font-size:26px;font-weight:700;color:#FFFFFF;letter-spacing:0.5px;">UniGo</h1>
@@ -171,7 +171,7 @@ const sendWelcomeEmail = async ({ email, fullName, username, busNumber, routeNam
           <!-- CTA Button -->
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
             <tr><td align="center" style="padding-bottom:8px;">
-              <a href="https://trackmate-lemon.vercel.app/" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#F57C00,#FF9800);color:#fff;font-size:15px;font-weight:600;text-decoration:none;padding:13px 36px;border-radius:8px;box-shadow:0 3px 10px rgba(245,124,0,0.3);">Open UniGo</a>
+              <a href="https://app-unigo.vercel.app/" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#F57C00,#FF9800);color:#fff;font-size:15px;font-weight:600;text-decoration:none;padding:13px 36px;border-radius:8px;box-shadow:0 3px 10px rgba(245,124,0,0.3);">Open UniGo</a>
             </td></tr>
           </table>
 
@@ -183,9 +183,9 @@ const sendWelcomeEmail = async ({ email, fullName, username, busNumber, routeNam
           <p style="margin:0 0 14px;font-size:12px;color:#AAA;">Smart Campus Transportation System</p>
           <table role="presentation" cellspacing="0" cellpadding="0" style="margin:0 auto;">
             <tr>
-              <td style="padding:0 8px;"><a href="https://trackmate-lemon.vercel.app/" style="font-size:12px;color:#F57C00;text-decoration:none;">Dashboard</a></td>
+              <td style="padding:0 8px;"><a href="https://app-unigo.vercel.app/" style="font-size:12px;color:#F57C00;text-decoration:none;">Dashboard</a></td>
               <td style="color:#DDD;font-size:12px;">|</td>
-              <td style="padding:0 8px;"><a href="https://maganti-praveen.github.io/UniGo/" style="font-size:12px;color:#F57C00;text-decoration:none;">Website</a></td>
+              <td style="padding:0 8px;"><a href="https://app-unigo.vercel.app/" style="font-size:12px;color:#F57C00;text-decoration:none;">Website</a></td>
             </tr>
           </table>
           <p style="margin:16px 0 0;font-size:11px;color:#BBB;">You received this email because an account was created for you on UniGo.</p>
@@ -237,7 +237,7 @@ const sendStopArrivalEmail = async ({ email, fullName, stopName, etaMinutes }) =
 
         <!-- Header -->
         <tr><td style="background:linear-gradient(135deg,#F57C00 0%,#FF9800 50%,#FFB74D 100%);border-radius:12px 12px 0 0;padding:30px 32px;text-align:center;">
-          <img src="https://trackmate-lemon.vercel.app/email-logo.png" alt="UniGo" width="50" height="50" style="display:block;margin:0 auto;border-radius:12px;" />
+          <img src="https://app-unigo.vercel.app/email-logo.png" alt="UniGo" width="50" height="50" style="display:block;margin:0 auto;border-radius:12px;" />
           <h1 style="margin:12px 0 0;font-size:22px;font-weight:700;color:#FFFFFF;">Bus Arriving Soon</h1>
           <p style="margin:6px 0 0;font-size:13px;color:rgba(255,255,255,0.9);">UniGo Alert</p>
         </td></tr>
@@ -260,7 +260,7 @@ const sendStopArrivalEmail = async ({ email, fullName, stopName, etaMinutes }) =
           <!-- CTA -->
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
             <tr><td align="center">
-              <a href="https://trackmate-lemon.vercel.app/" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#F57C00,#FF9800);color:#fff;font-size:14px;font-weight:600;text-decoration:none;padding:12px 32px;border-radius:8px;box-shadow:0 3px 10px rgba(245,124,0,0.3);">Track Live</a>
+              <a href="https://app-unigo.vercel.app/" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#F57C00,#FF9800);color:#fff;font-size:14px;font-weight:600;text-decoration:none;padding:12px 32px;border-radius:8px;box-shadow:0 3px 10px rgba(245,124,0,0.3);">Track Live</a>
             </td></tr>
           </table>
 
@@ -319,7 +319,7 @@ const sendPasswordResetEmail = async ({ email, fullName, username, tempPassword 
 
         <!-- Header -->
         <tr><td style="background:linear-gradient(135deg,#F57C00 0%,#FF9800 50%,#FFB74D 100%);border-radius:12px 12px 0 0;padding:36px 32px;text-align:center;">
-          <img src="https://trackmate-lemon.vercel.app/email-logo.png" alt="UniGo" width="56" height="56" style="display:block;margin:0 auto;border-radius:14px;" />
+          <img src="https://app-unigo.vercel.app/email-logo.png" alt="UniGo" width="56" height="56" style="display:block;margin:0 auto;border-radius:14px;" />
           <h1 style="margin:14px 0 0;font-size:24px;font-weight:700;color:#FFFFFF;">Password Reset</h1>
           <p style="margin:6px 0 0;font-size:14px;color:rgba(255,255,255,0.9);">UniGo – Smart Bus Tracking</p>
         </td></tr>
@@ -370,7 +370,7 @@ const sendPasswordResetEmail = async ({ email, fullName, username, tempPassword 
           <!-- CTA Button -->
           <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
             <tr><td align="center" style="padding-bottom:8px;">
-              <a href="https://trackmate-lemon.vercel.app/" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#F57C00,#FF9800);color:#fff;font-size:15px;font-weight:600;text-decoration:none;padding:13px 36px;border-radius:8px;box-shadow:0 3px 10px rgba(245,124,0,0.3);">Log In Now</a>
+              <a href="https://app-unigo.vercel.app/" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#F57C00,#FF9800);color:#fff;font-size:15px;font-weight:600;text-decoration:none;padding:13px 36px;border-radius:8px;box-shadow:0 3px 10px rgba(245,124,0,0.3);">Log In Now</a>
             </td></tr>
           </table>
 
@@ -382,9 +382,9 @@ const sendPasswordResetEmail = async ({ email, fullName, username, tempPassword 
           <p style="margin:0 0 14px;font-size:12px;color:#AAA;">Smart Campus Transportation System</p>
           <table role="presentation" cellspacing="0" cellpadding="0" style="margin:0 auto;">
             <tr>
-              <td style="padding:0 8px;"><a href="https://trackmate-lemon.vercel.app/" style="font-size:12px;color:#F57C00;text-decoration:none;">Dashboard</a></td>
+              <td style="padding:0 8px;"><a href="https://app-unigo.vercel.app/" style="font-size:12px;color:#F57C00;text-decoration:none;">Dashboard</a></td>
               <td style="color:#DDD;font-size:12px;">|</td>
-              <td style="padding:0 8px;"><a href="https://maganti-praveen.github.io/UniGo/" style="font-size:12px;color:#F57C00;text-decoration:none;">Website</a></td>
+              <td style="padding:0 8px;"><a href="https://app-unigo.vercel.app/" style="font-size:12px;color:#F57C00;text-decoration:none;">Website</a></td>
             </tr>
           </table>
           <p style="margin:16px 0 0;font-size:11px;color:#BBB;">You received this email because a password reset was requested for your UniGo account.</p>
@@ -415,4 +415,3 @@ module.exports = {
   sendStopArrivalEmail,
   sendPasswordResetEmail
 };
-
