@@ -47,4 +47,3 @@ Anyone can also follow a bus through a public tracking link.
 React, Vite, Leaflet, Supabase, Node.js, Express, Socket.IO, PWA
 
 ---
-<sub>Based on TrackMate by Maganti Praveen Sai and team. UniGo rebrand and Supabase setup by Yashwant Singh. Screenshots are edited mockups with demo data.</sub>
