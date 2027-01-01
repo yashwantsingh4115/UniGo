@@ -8,16 +8,6 @@
 
 UniGo shows students where their bus is and when it will reach their stop. Drivers share live location from their phone, and admins manage buses, routes and students from one dashboard.
 
-## Credits
-
-UniGo is a rebranded version of a college bus tracking project (originally TrackMate) by [Maganti Praveen Sai](https://maganti-praveen.github.io/UniGo/) and team, built for Ramachandra College of Engineering, Eluru.
-
-**Maintained here by Yashwant Singh (Yashu).** Changes in this version:
-- Renamed to UniGo with a new logo
-- Supabase database setup
-
-Screenshots are edited mockups with demo data, based on the original build.
-
 ## Features
 
 | Students | Drivers | Admins |
@@ -55,3 +45,6 @@ Anyone can also follow a bus through a public tracking link.
 ## Tech stack
 
 React, Vite, Leaflet, Supabase, Node.js, Express, Socket.IO, PWA
+
+---
+<sub>Based on TrackMate by Maganti Praveen Sai and team. UniGo rebrand and Supabase setup by Yashwant Singh. Screenshots are edited mockups with demo data.</sub>
