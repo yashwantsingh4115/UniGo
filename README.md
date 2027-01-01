@@ -2,6 +2,8 @@
 
 <h3 align="center">Real-time college bus tracking for students, drivers and admins</h3>
 
+<p align="center"><b>🔗 Live: <a href="https://app-unigo.vercel.app">https://app-unigo.vercel.app</a></b></p>
+
 ## About
 
 UniGo shows students where their bus is and when it will reach their stop. Drivers share live location from their phone, and admins manage buses, routes and students from one dashboard.
